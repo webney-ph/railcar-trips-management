@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Railcar.API/Railcar.API.csproj" Id="93af3e3d-3f15-4554-bf46-edd1b40ecf3d" DisplayName="RailCar.API" />
+  <Project Path="Railcar.Core/Railcar.Core.csproj" Id="82c3ab7c-7848-485d-ada9-f5ceb5bacef7" DisplayName="RailCar.Core" />
+  <Project Path="Railcar.DataStore/Railcar.DataStore.csproj" Id="e7d81663-97f6-4ee0-95be-8509d2b018c4" DisplayName="RailCar.DataStore" />
+  <Project Path="Railcar.Service/Railcar.Service.csproj" Id="e64f08aa-7776-4bd9-a943-3fa3acaa52dd" DisplayName="RailCar.Service" />
+  <Project Path="RailCar.Web/RailCar.Web.csproj" />
+</Solution>
